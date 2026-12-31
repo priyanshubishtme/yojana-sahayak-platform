@@ -2,6 +2,10 @@
 
 Use this edition to explore schemes and inspect the sources behind an eligibility result. Check the latest official notice before applying. The responsible department makes the final decision.
 
+**Where to start**
+
+Open one scheme and compare the eligibility explanation with the cited source and effective date. Use sample details while testing. Confirm requirements with the issuing department before applying.
+
 Related work includes the [INNOVISTA team edition](https://github.com/priyanshubishtme/yojana-sahayak-innovista) and the [standalone retrieval service](https://github.com/priyanshubishtme/yojana-sahayak-retrieval).
 
 Yojana Sahayak helps people discover relevant Indian central and state welfare schemes, understand eligibility, and explore official source documents. It combines hybrid retrieval with administrator-approved rules so that guidance can be traced to supporting evidence.
@@ -105,3 +109,7 @@ Contributions are welcome. Please open an issue to discuss significant changes b
 ## License
 
 No license information was provided. Add a `LICENSE` file and update this section before publishing the repository for reuse.
+
+## Code reuse
+
+The [MIT license](LICENSE) applies to original source code contributed by Priyanshu Bisht and participating collaborators who authorized this license. This grant excludes third-party code, artwork, media, fonts, model weights, datasets, personal documents and branding. Existing notices and attribution requirements remain in effect.
