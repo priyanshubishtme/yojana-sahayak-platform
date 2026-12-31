@@ -1,6 +1,8 @@
 # Yojana Sahayak (योजना सहायक)
 
-**Verified government scheme intelligence and evidence-grounded citizen guidance**
+Use this edition to explore schemes and inspect the sources behind an eligibility result. Check the latest official notice before applying. The responsible department makes the final decision.
+
+Related work includes the [INNOVISTA team edition](https://github.com/priyanshubishtme/yojana-sahayak-innovista) and the [standalone retrieval service](https://github.com/priyanshubishtme/yojana-sahayak-retrieval).
 
 Yojana Sahayak helps people discover relevant Indian central and state welfare schemes, understand eligibility, and explore official source documents. It combines hybrid retrieval with administrator-approved rules so that guidance can be traced to supporting evidence.
 
